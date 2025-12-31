@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task 3 - SaaS Homepage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+body{
+  background:#0f0f12;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding-bottom:80px;
+}
+.saas-section{
+  width:100%;
+  max-width:1100px;
+  padding:40px 20px;
+}
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:40px;
+}
+.logo{
+  font-size:22px;
+  font-weight:800;
+}
+.nav-links{
+  display:flex;
+  gap:20px;
+  opacity:0.9;
+}
+.hero{
+  text-align:center;
+  margin-top:40px;
+}
+.hero h1{
+  font-size:48px;
+  line-height:1.2;
+}
+.hero p{
+  margin:20px auto;
+  max-width:600px;
+  opacity:.8;
+}
+.hero button{
+  padding:12px 26px;
+  border:none;
+  background:#6366f1;
+  color:white;
+  border-radius:8px;
+  margin-top:10px;
+  cursor:pointer;
+}
+.cards{
+  margin-top:60px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  background:#15151c;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid #27272f;
+}
+@media(max-width:800px){
+  .cards{ grid-template-columns:1fr; }
+  .hero h1{ font-size:34px; }
+}
+</style>
+</head>
+
+<body>
+<section class="saas-section">
+  <div class="navbar">
+    <div class="logo">CloudFlow</div>
+    <div class="nav-links">
+      <span>Features</span>
+      <span>Pricing</span>
+      <span>Contact</span>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h1>Grow Your Business With AI-Powered Tools</h1>
+    <p>CloudFlow helps you automate workflow, scale faster, and deliver amazing customer experiences.</p>
+    <button>Get Started</button>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Automation</h3>
+      <p>Reduce manual work using smart triggers.</p>
+    </div>
+
+    <div class="card">
+      <h3>Analytics</h3>
+      <p>Understand your users with real-time dashboards.</p>
+    </div>
+
+    <div class="card">
+      <h3>Security</h3>
+      <p>Enterprise-level protection for your data.</p>
+    </div>
+  </div>
+</section>
+</body>
+</html>
